@@ -69,10 +69,10 @@ const PROJECTS = [
     url: "https://mazegenerator.carterscoding.com/",
   },
   {
-    title: "Battle World",
+    title: "Zero Strike",
     featured: true,
-    image: "images/battle-world.png",
-    url: "https://battleworld.carterscoding.com/",
+    image: "images/zero-strike.png",
+    url: "https://zerostrike.carterscoding.com/",
   },
   {
     title: "Bad Advice Simulator",
