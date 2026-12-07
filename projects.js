@@ -89,4 +89,10 @@ const PROJECTS = [
     image: "images/driftfield.png",
     url: "https://driftfield.carterscoding.com/",
   },
+  {
+    title: "Finals Review",
+    featured: true,
+    image: "images/finals-review.png",
+    url: "https://finalsreview.carterscoding.com/",
+  },
 ];
