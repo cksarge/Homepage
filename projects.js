@@ -95,4 +95,10 @@ const PROJECTS = [
     image: "images/finals-review.png",
     url: "https://finalsreview.carterscoding.com/",
   },
+  {
+    title: "Cubed",
+    featured: true,
+    image: "images/cubed.png",
+    url: "https://cubed.carterscoding.com/",
+  },
 ];
