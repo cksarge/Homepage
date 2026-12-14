@@ -79,16 +79,16 @@ const PROJECTS = [
     image: "images/bad-advice-simulator.png",
     url: "https://badadvicesim.carterscoding.com/",
   },
-  {
-    title: "Restaurant For Monsters",
-    image: "images/restaurant-for-monsters.png",
-    url: "https://monsters.carterscoding.com/",
-  },
-  {
-    title: "Driftfield",
-    image: "images/driftfield.png",
-    url: "https://driftfield.carterscoding.com/",
-  },
+//  {
+//    title: "Restaurant For Monsters",
+//    image: "images/restaurant-for-monsters.png",
+//    url: "https://monsters.carterscoding.com/",
+//  },
+//  {
+//    title: "Driftfield",
+//    image: "images/driftfield.png",
+//    url: "https://driftfield.carterscoding.com/",
+//  },
   {
     title: "Finals Review",
     featured: true,
